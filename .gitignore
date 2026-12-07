@@ -1,0 +1,5 @@
+secret.key
+users.txt
+lockout.json
+*.enc
+__pycache__/
